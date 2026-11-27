@@ -112,7 +112,7 @@ main {
 .tarjetas img { border-radius: 8px; aspect-ratio: 4 / 3; object-fit: cover; }
 .tarjetas h3  { margin: 0; }
 .tarjetas p   { margin: 0; }
-
+.tarjetas img:hover { transform: scale(1.05); }
 /* ---------- Llamada a la acción ---------- */
 .cta {
   display: grid;
