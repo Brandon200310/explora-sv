@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulario de consulta para planificar tu viaje por El Salvador.">
+  <title>Planifica tu viaje | Explora SV</title>
+  <!-- Fase 2: <link rel="stylesheet" href="css/estilos.css"> -->
+</head>
+<body>
+  <a href="#contenido">Saltar al contenido</a>
+  <header>
+    <a href="index.html"><img src="img/logo.png" alt="Logotipo de Explora SV" width="120" height="40"></a>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="destinos.html">Destinos</a></li>
+        <li><a href="favoritos.html">Favoritos</a></li>
+        <li><a href="planifica.html">Planifica tu viaje</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <h1>Planifica tu viaje</h1>
+    <p>Completa el formulario y te contactaremos con opciones para tu visita.</p>
+    <form action="#" method="post">
+      <p><label for="nombre">Nombre completo</label><br>
+      <input type="text" id="nombre" name="nombre" required autocomplete="name"></p>
+
+      <p><label for="correo">Correo electrónico</label><br>
+      <input type="email" id="correo" name="correo" required autocomplete="email"></p>
+
+      <p><label for="telefono">Teléfono</label><br>
+      <input type="tel" id="telefono" name="telefono" autocomplete="tel"></p>
+
+      <p><label for="llegada">Fecha de llegada</label><br>
+      <input type="date" id="llegada" name="llegada" required></p>
+
+      <p><label for="salida">Fecha de salida</label><br>
+      <input type="date" id="salida" name="salida" required></p>
+
+      <p><label for="personas">Número de personas</label><br>
+      <input type="number" id="personas" name="personas" min="1" max="30" value="1" required></p>
+
+      <fieldset>
+        <legend>Destinos de interés</legend>
+        <p><label><input type="checkbox" name="regiones" value="Ruta de las Flores"> Ruta de las Flores</label></p>
+        <p><label><input type="checkbox" name="regiones" value="Santa Ana y Lago de Coatepeque"> Santa Ana y Lago de Coatepeque</label></p>
+        <p><label><input type="checkbox" name="regiones" value="Costa del Bálsamo (Surf City)"> Costa del Bálsamo (Surf City)</label></p>
+        <p><label><input type="checkbox" name="regiones" value="Suchitoto y el norte"> Suchitoto y el norte</label></p>
+        <p><label><input type="checkbox" name="regiones" value="Ruta de Paz (Morazán)"> Ruta de Paz (Morazán)</label></p>
+        <p><label><input type="checkbox" name="regiones" value="San Salvador y alrededores"> San Salvador y alrededores</label></p>
+        <p><label><input type="checkbox" name="regiones" value="Oriente y Golfo de Fonseca"> Oriente y Golfo de Fonseca</label></p>
+      </fieldset>
+
+      <p><label for="mensaje">Mensaje</label><br>
+      <textarea id="mensaje" name="mensaje" rows="5"></textarea></p>
+
+      <button type="submit">Enviar consulta</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Explora SV · Proyecto integrador, Jóvenes Innovadores.</p>
+    <p>Fotografías: ver fuentes en <a href="nosotros.html">Nosotros</a>.</p>
+  </footer>
+</body>
+</html>

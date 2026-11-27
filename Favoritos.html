@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ficha completa de un destino turístico de El Salvador.">
+  <title>Detalle del destino | Explora SV</title>
+  <!-- Fase 2: <link rel="stylesheet" href="css/estilos.css"> -->
+</head>
+<body>
+  <a href="#contenido">Saltar al contenido</a>
+  <header>
+    <a href="index.html"><img src="img/logo.png" alt="Logotipo de Explora SV" width="120" height="40"></a>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="destinos.html">Destinos</a></li>
+        <li><a href="favoritos.html">Favoritos</a></li>
+        <li><a href="planifica.html">Planifica tu viaje</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- Fase 1: ejemplo estático (id=1). En la Fase 3 se llenará desde datos/destinos.json según ?id= -->
+    <nav aria-label="Ruta de navegación"><a href="destinos.html">Destinos</a> / Cascada Los Chorros de la Calera</nav>
+    <article>
+      <h1>Cascada Los Chorros de la Calera</h1>
+      <p>Ruta de las Flores · Juayúa · Naturaleza</p>
+
+      <section aria-labelledby="galeria">
+        <h2 id="galeria">Galería</h2>
+        <figure><img src="img/destinos/chorros-calera.jpg" alt="Caída principal de Los Chorros de la Calera" width="600" height="400"><figcaption>Caída principal.</figcaption></figure>
+        <figure><img src="img/destinos/chorros-calera-2.jpg" alt="Sendero entre cafetales hacia las cascadas" width="600" height="400"><figcaption>Sendero entre cafetales.</figcaption></figure>
+      </section>
+
+      <section aria-labelledby="descripcion">
+        <h2 id="descripcion">Descripción</h2>
+        <p>Siete caídas de agua rodeadas de cafetales, ideales para caminar y refrescarse.</p>
+      </section>
+
+      <section aria-labelledby="que-hacer">
+        <h2 id="que-hacer">Qué hacer</h2>
+        <ul>
+          <li>Caminar por el sendero hacia las caídas.</li>
+          <li>Tomar fotografías del paisaje.</li>
+          <li>Visitar el casco urbano de Juayúa y su feria gastronómica de fin de semana.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="info">
+        <h2 id="info">Información práctica</h2>
+        <dl>
+          <dt>Cómo llegar</dt><dd>A 15 minutos del centro de Juayúa, con camino señalizado.</dd>
+          <dt>Horario</dt><dd>8:00 a. m. – 4:00 p. m.</dd>
+          <dt>Precio de referencia</dt><dd>Desde $5</dd>
+        </dl>
+      </section>
+
+      <section aria-labelledby="clima">
+        <h2 id="clima">Clima actual</h2>
+        <p id="clima-actual">El clima se mostrará aquí en la Fase 3 (API Open-Meteo).</p>
+      </section>
+
+      <section aria-labelledby="cerca">
+        <h2 id="cerca">Alojamientos y restaurantes cercanos</h2>
+        <ul>
+          <li>Restaurante u hospedaje 1 (nombre real, verificado)</li>
+          <li>Restaurante u hospedaje 2 (nombre real, verificado)</li>
+        </ul>
+      </section>
+
+      <p><button type="button">Guardar en favoritos</button> <a href="planifica.html">Planifica tu viaje</a></p>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Explora SV · Proyecto integrador, Jóvenes Innovadores.</p>
+    <p>Fotografías: ver fuentes en <a href="nosotros.html">Nosotros</a>.</p>
+  </footer>
+</body>
+</html>

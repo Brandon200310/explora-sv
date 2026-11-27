@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de destinos turísticos de El Salvador filtrable por región y categoría.">
+  <title>Destinos | Explora SV</title>
+  <!-- Fase 2: <link rel="stylesheet" href="css/estilos.css"> -->
+</head>
+<body>
+  <a href="#contenido">Saltar al contenido</a>
+  <header>
+    <a href="index.html"><img src="img/logo.png" alt="Logotipo de Explora SV" width="120" height="40"></a>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="destinos.html">Destinos</a></li>
+        <li><a href="favoritos.html">Favoritos</a></li>
+        <li><a href="planifica.html">Planifica tu viaje</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <h1>Destinos de El Salvador</h1>
+    <form aria-label="Filtros del catálogo">
+      <fieldset>
+        <legend>Filtrar destinos</legend>
+        <label for="filtro-region">Región</label>
+        <select id="filtro-region" name="region">
+          <option value="">Todas</option>
+          <option value="Ruta de las Flores">Ruta de las Flores</option>
+          <option value="Santa Ana y Lago de Coatepeque">Santa Ana y Lago de Coatepeque</option>
+          <option value="Costa del Bálsamo (Surf City)">Costa del Bálsamo (Surf City)</option>
+          <option value="Suchitoto y el norte">Suchitoto y el norte</option>
+          <option value="Ruta de Paz (Morazán)">Ruta de Paz (Morazán)</option>
+          <option value="San Salvador y alrededores">San Salvador y alrededores</option>
+          <option value="Oriente y Golfo de Fonseca">Oriente y Golfo de Fonseca</option>
+        </select>
+        <label for="filtro-categoria">Categoría</label>
+        <select id="filtro-categoria" name="categoria">
+          <option value="">Todas</option>
+          <option value="naturaleza">Naturaleza</option>
+          <option value="playa">Playa</option>
+          <option value="cultura">Cultura</option>
+          <option value="gastronomía">Gastronomía</option>
+          <option value="aventura">Aventura</option>
+          <option value="pueblos">Pueblos</option>
+        </select>
+        <!-- Los filtros funcionarán en la Fase 3 con JavaScript -->
+      </fieldset>
+    </form>
+    <section aria-label="Catálogo de destinos">
+      <article data-region="Ruta de las Flores" data-categoria="naturaleza">
+        <img src="img/destinos/chorros-calera.jpg" alt="Cascada Los Chorros de la Calera" width="400" height="300" loading="lazy">
+        <h3>Cascada Los Chorros de la Calera</h3>
+        <p>Ruta de las Flores · Juayúa</p>
+        <p>Categoría: naturaleza · Desde $5</p>
+        <a href="destino.html?id=1">Ver más</a>
+      </article>
+      <article data-region="Ruta de las Flores" data-categoria="pueblos">
+        <img src="img/destinos/ataco.jpg" alt="Pueblo de Concepción de Ataco" width="400" height="300" loading="lazy">
+        <h3>Pueblo de Concepción de Ataco</h3>
+        <p>Ruta de las Flores · Concepción de Ataco</p>
+        <p>Categoría: pueblos · Desde $0</p>
+        <a href="destino.html?id=2">Ver más</a>
+      </article>
+      <article data-region="Santa Ana y Lago de Coatepeque" data-categoria="naturaleza">
+        <img src="img/destinos/lago-coatepeque.jpg" alt="Lago de Coatepeque" width="400" height="300" loading="lazy">
+        <h3>Lago de Coatepeque</h3>
+        <p>Santa Ana y Lago de Coatepeque · El Congo</p>
+        <p>Categoría: naturaleza · Desde $3</p>
+        <a href="destino.html?id=3">Ver más</a>
+      </article>
+      <article data-region="Santa Ana y Lago de Coatepeque" data-categoria="cultura">
+        <img src="img/destinos/tazumal.jpg" alt="Parque Arqueológico Tazumal" width="400" height="300" loading="lazy">
+        <h3>Parque Arqueológico Tazumal</h3>
+        <p>Santa Ana y Lago de Coatepeque · Chalchuapa</p>
+        <p>Categoría: cultura · Desde $3</p>
+        <a href="destino.html?id=4">Ver más</a>
+      </article>
+      <article data-region="Costa del Bálsamo (Surf City)" data-categoria="playa">
+        <img src="img/destinos/el-tunco.jpg" alt="Playa El Tunco" width="400" height="300" loading="lazy">
+        <h3>Playa El Tunco</h3>
+        <p>Costa del Bálsamo (Surf City) · Tamanique</p>
+        <p>Categoría: playa · Desde $0</p>
+        <a href="destino.html?id=5">Ver más</a>
+      </article>
+      <article data-region="Costa del Bálsamo (Surf City)" data-categoria="aventura">
+        <img src="img/destinos/el-zonte.jpg" alt="Playa El Zonte" width="400" height="300" loading="lazy">
+        <h3>Playa El Zonte</h3>
+        <p>Costa del Bálsamo (Surf City) · Chiltiupán</p>
+        <p>Categoría: aventura · Desde $0</p>
+        <a href="destino.html?id=6">Ver más</a>
+      </article>
+      <article data-region="Suchitoto y el norte" data-categoria="pueblos">
+        <img src="img/destinos/suchitoto.jpg" alt="Centro histórico de Suchitoto" width="400" height="300" loading="lazy">
+        <h3>Centro histórico de Suchitoto</h3>
+        <p>Suchitoto y el norte · Suchitoto</p>
+        <p>Categoría: pueblos · Desde $0</p>
+        <a href="destino.html?id=7">Ver más</a>
+      </article>
+      <article data-region="Suchitoto y el norte" data-categoria="naturaleza">
+        <img src="img/destinos/los-tercios.jpg" alt="Cascada Los Tercios" width="400" height="300" loading="lazy">
+        <h3>Cascada Los Tercios</h3>
+        <p>Suchitoto y el norte · Suchitoto</p>
+        <p>Categoría: naturaleza · Desde $2</p>
+        <a href="destino.html?id=8">Ver más</a>
+      </article>
+      <article data-region="Ruta de Paz (Morazán)" data-categoria="cultura">
+        <img src="img/destinos/museo-revolucion.jpg" alt="Museo de la Revolución Salvadoreña" width="400" height="300" loading="lazy">
+        <h3>Museo de la Revolución Salvadoreña</h3>
+        <p>Ruta de Paz (Morazán) · Perquín</p>
+        <p>Categoría: cultura · Desde $3</p>
+        <a href="destino.html?id=9">Ver más</a>
+      </article>
+      <article data-region="Ruta de Paz (Morazán)" data-categoria="aventura">
+        <img src="img/destinos/rio-sapo.jpg" alt="Río Sapo" width="400" height="300" loading="lazy">
+        <h3>Río Sapo</h3>
+        <p>Ruta de Paz (Morazán) · Perquín</p>
+        <p>Categoría: aventura · Desde $3</p>
+        <a href="destino.html?id=10">Ver más</a>
+      </article>
+      <article data-region="San Salvador y alrededores" data-categoria="naturaleza">
+        <img src="img/destinos/el-boqueron.jpg" alt="Parque Nacional El Boquerón" width="400" height="300" loading="lazy">
+        <h3>Parque Nacional El Boquerón</h3>
+        <p>San Salvador y alrededores · Quezaltepeque</p>
+        <p>Categoría: naturaleza · Desde $1</p>
+        <a href="destino.html?id=11">Ver más</a>
+      </article>
+      <article data-region="San Salvador y alrededores" data-categoria="cultura">
+        <img src="img/destinos/joya-de-ceren.jpg" alt="Joya de Cerén" width="400" height="300" loading="lazy">
+        <h3>Joya de Cerén</h3>
+        <p>San Salvador y alrededores · San Juan Opico</p>
+        <p>Categoría: cultura · Desde $3</p>
+        <a href="destino.html?id=12">Ver más</a>
+      </article>
+      <article data-region="Oriente y Golfo de Fonseca" data-categoria="playa">
+        <img src="img/destinos/el-cuco.jpg" alt="Playa El Cuco" width="400" height="300" loading="lazy">
+        <h3>Playa El Cuco</h3>
+        <p>Oriente y Golfo de Fonseca · Chirilagua</p>
+        <p>Categoría: playa · Desde $0</p>
+        <a href="destino.html?id=13">Ver más</a>
+      </article>
+      <article data-region="Oriente y Golfo de Fonseca" data-categoria="gastronomía">
+        <img src="img/destinos/la-union.jpg" alt="Puerto de La Unión y Golfo de Fonseca" width="400" height="300" loading="lazy">
+        <h3>Puerto de La Unión y Golfo de Fonseca</h3>
+        <p>Oriente y Golfo de Fonseca · La Unión</p>
+        <p>Categoría: gastronomía · Desde $0</p>
+        <a href="destino.html?id=14">Ver más</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Explora SV · Proyecto integrador, Jóvenes Innovadores.</p>
+    <p>Fotografías: ver fuentes en <a href="nosotros.html">Nosotros</a>.</p>
+  </footer>
+</body>
+</html>
