@@ -1,0 +1,145 @@
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+ul  { list-style: none; margin: 0; padding: 0; }
+
+.saltar {
+  position: absolute;
+  left: -999px;
+}
+.saltar:focus { left: 0; background: #fff; padding: .5rem; z-index: 10; }
+
+/* ---------- GRID 1: página completa ---------- */
+#principal {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header header"
+    "aside  main"
+    "footer footer";
+  min-height: 100vh;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+header { grid-area: header; }
+aside  { grid-area: aside; }
+main   { grid-area: main; }
+footer { grid-area: footer; }
+
+header, aside, main, footer {
+  border: 2px solid black;
+  border-radius: 15px;
+  padding: 1rem;
+}
+
+/* ---------- GRID 2: header (logo | menú) ---------- */
+header {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 1rem;
+}
+
+nav ul {
+  display: grid;
+  grid-auto-flow: column;   /* un enlace por columna */
+  justify-content: end;
+  gap: 1.5rem;
+}
+
+/* ---------- GRID 3: aside (lista de regiones) ---------- */
+aside ul {
+  display: grid;
+  gap: .5rem;
+}
+
+/* ---------- GRID 4: main (secciones apiladas) ---------- */
+main {
+  display: grid;
+  gap: 2rem;
+  align-content: start;
+}
+
+/* Hero: imagen de fondo con el texto encima */
+.hero {
+  display: grid;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.hero > * { grid-area: 1 / 1; }       /* imagen y texto en la misma celda */
+.hero img { width: 100%; height: 100%; max-height: 420px; object-fit: cover; }
+.hero-texto {
+  align-self: center;
+  justify-self: start;
+  max-width: 500px;
+  margin: 1rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, .9);
+  border-radius: 12px;
+}
+
+/* Formulario de búsqueda: etiqueta arriba, campo y botón en la fila de abajo */
+.hero-texto form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .5rem;
+}
+.hero-texto label { grid-column: 1 / -1; }
+
+/* ---------- GRID 5: tarjetas de destinos ---------- */
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.tarjetas article {
+  display: grid;
+  gap: .5rem;
+  align-content: start;
+  border: 1px solid #999;
+  border-radius: 12px;
+  padding: 1rem;
+}
+.tarjetas img { border-radius: 8px; aspect-ratio: 4 / 3; object-fit: cover; }
+.tarjetas h3  { margin: 0; }
+.tarjetas p   { margin: 0; }
+
+/* ---------- Llamada a la acción ---------- */
+.cta {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: .5rem;
+}
+
+/* ---------- GRID 6: footer ---------- */
+footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+footer p { margin: 0; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 800px) {
+  #principal {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "aside"
+      "main"
+      "footer";
+  }
+  header { grid-template-columns: 1fr; justify-items: center; }
+  nav ul { grid-auto-flow: row; justify-content: center; text-align: center; }
+  footer { grid-template-columns: 1fr; }
+}
