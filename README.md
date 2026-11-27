@@ -164,8 +164,8 @@ EXPLORA-SV/
 
 El portal será publicado en Internet para facilitar su acceso y demostrar el funcionamiento de las funcionalidades implementadas.
 
-- **Repositorio:** Pendiente de agregar.
-- **Sitio web:** Pendiente de publicación.
+- **Repositorio:https://github.com/Brandon200310/explora-sv.git.
+- **Sitio web:https://github.com/Brandon200310/explora-sv.
 
 ## 📚 Fuentes y recursos
 
